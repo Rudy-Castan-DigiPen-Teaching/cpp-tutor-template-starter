@@ -1,0 +1,31 @@
+# GitHub Copilot inline suggestion block list.
+# Works like .gitignore -- matched files receive NO inline completions.
+# Respected by: Visual Studio Code, Visual Studio, and JetBrains IDEs
+# (via the GitHub Copilot extension).
+#
+# Blocks inline suggestions for C and C++ source files.
+#
+# To re-enable Copilot for specific files or folders (e.g., instructor
+# demos, solution keys, or non-assignment tooling), prefix with `!`:
+#   !demos/**
+#   !tools/**
+#   !vendor/**
+#
+# To tighten coverage to specific assignment folders, add patterns like:
+#   hw*/**
+#   assignment*/**
+
+# C / C++
+*.c
+*.h
+*.cc
+*.cpp
+*.cxx
+*.c++
+*.hh
+*.hpp
+*.hxx
+*.h++
+*.ipp
+*.tpp
+*.inl

@@ -1,0 +1,18 @@
+{
+  // Disable GitHub Copilot inline suggestions in VS Code for C and C++.
+  // Belt-and-suspenders companion to `.copilotignore`.
+  //
+  // VS Code toggles Copilot by language ID (not file extension), so this list
+  // covers language IDs rather than extensions. Find IDs at:
+  // https://code.visualstudio.com/docs/languages/identifiers
+  //
+  // To re-enable Copilot for a specific language (e.g., for instructor-only
+  // helper files), set it to `true`.
+  "github.copilot.enable": {
+    "*": false,
+
+    // C / C++
+    "c": false,
+    "cpp": false
+  }
+}
